@@ -11,6 +11,8 @@ from fastapi import FastAPI
 from api.v1.api import api_router
 from core.database import Base, engine
 
+from models.users import User
+
 # 1. Crear instancia de FastAPI
 app = FastAPI(
     title="Mi primera API FAST API",
